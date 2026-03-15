@@ -3,3 +3,7 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
+
+.flags img{
+width: 60px; margin-right: 5px;
+}
